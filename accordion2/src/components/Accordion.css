@@ -1,0 +1,42 @@
+.App {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .main {
+    margin-bottom: 20px;
+  }
+  
+  .accordion {
+    width: 80%;
+    margin: 0 auto;
+    max-width: 600px;
+  }
+  
+  .accordion-item {
+    background-color: #8B4513;
+    color: white;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  
+  .title {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .title:hover {
+    background-color: #704214;
+  }
+  
+  .text {
+    padding: 15px;
+    background-color: #5A2D0C;
+  }
+  

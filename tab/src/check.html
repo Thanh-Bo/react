@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabbed Interface</title>
+    <style>
+        /* Container for the tabs */
+        .tab-container {
+            display: flex;
+            cursor: pointer;
+        }
+
+        /* Style for each tab */
+        .tab {
+            padding: 10px 20px;
+            color: white;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        /* Specific colors for each tab */
+        .tab-1 {
+            background-color: #8BC34A;
+        }
+        .tab-2 {
+            background-color: #6A0DAD;
+        }
+        .tab-3 {
+            background-color: #6A0DAD;
+        }
+
+        /* Highlight active tab */
+        .active {
+            background-color: #4CAF50;
+        }
+
+        /* Content area style */
+        .tab-content {
+            margin-top: 20px;
+            font-size: 16px;
+            color: #8B0000;
+        }
+    </style>
+</head>
+<body>
+
+<div class="tab-container">
+    <div class="tab tab-1 active" onclick="showContent(1)">Tab 1</div>
+    <div class="tab tab-2" onclick="showContent(2)">Tab 2</div>
+    <div class="tab tab-3" onclick="showContent(3)">Tab 3</div>
+</div>
+
+<div id="content-1" class="tab-content">
+    This is content for Tab 1
+</div>
+<div id="content-2" class="tab-content" style="display: none;">
+    This is content for Tab 2
+</div>
+<div id="content-3" class="tab-content" style="display: none;">
+    This is content for Tab 3
+</div>
+
+<script>
+    // Function to show content for the selected tab
+    function showContent(tabNumber) {
+        // Hide all tab contents
+        document.querySelectorAll('.tab-content').forEach(content => {
+            content.style.display = 'none';
+        });
+        
+        // Remove active class from all tabs
+        document.querySelectorAll('.tab').forEach(tab => {
+            tab.classList.remove('active');
+        });
+        
+        // Show selected tab content and set active class
+        document.getElementById('content-' + tabNumber).style.display = 'block';
+        document.querySelector('.tab-' + tabNumber).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
